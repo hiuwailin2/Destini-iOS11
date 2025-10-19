@@ -1,0 +1,422 @@
+[
+  {
+    "id": "job-001",
+    "title": "iOS Developer",
+    "description": "Build delightful iOS apps using Swift and UIKit.",
+    "company": {
+      "id": "comp-apple-berlin",
+      "name": "Techify GmbH",
+      "website": "https://techify.example.com",
+      "industry": "Software"
+    },
+    "location": { "city": "Berlin", "region": "BE", "country": "DE", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 60000, "max": 85000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-002",
+    "title": "Desarrollador iOS",
+    "description": "Desarrolla aplicaciones iOS con Swift y UIKit.",
+    "company": {
+      "id": "comp-madrid-devs",
+      "name": "Madrid Devs",
+      "website": "https://madriddevs.example.es",
+      "industry": "Tecnología"
+    },
+    "location": { "city": "Madrid", "region": "MD", "country": "ES", "remote": false },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 35000, "max": 50000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-003",
+    "title": "Développeur iOS",
+    "description": "Développer des applications iOS performantes.",
+    "company": {
+      "id": "comp-paris-apps",
+      "name": "Paris Apps",
+      "website": "https://parisapps.example.fr",
+      "industry": "Logiciels"
+    },
+    "location": { "city": "Paris", "region": "IDF", "country": "FR", "remote": true },
+    "employmentType": "contract",
+    "salaryRange": { "min": 400, "max": 600, "currency": "EUR", "period": "day" }
+  },
+  {
+    "id": "job-004",
+    "title": "Android Developer",
+    "description": "Create high quality Android apps in Kotlin.",
+    "company": {
+      "id": "comp-london-mobile",
+      "name": "London Mobile",
+      "website": "https://londonmobile.example.co.uk",
+      "industry": "Software"
+    },
+    "location": { "city": "London", "region": "LDN", "country": "UK", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 55000, "max": 90000, "currency": "GBP", "period": "year" }
+  },
+  {
+    "id": "job-005",
+    "title": "工程師 iOS",
+    "description": "使用 Swift 開發 iOS 應用程式。",
+    "company": {
+      "id": "comp-taipei-tech",
+      "name": "台北科技",
+      "website": "https://taipeitech.example.tw",
+      "industry": "軟體"
+    },
+    "location": { "city": "台北", "region": "", "country": "TW", "remote": false },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 900000, "max": 1400000, "currency": "TWD", "period": "year" }
+  },
+  {
+    "id": "job-006",
+    "title": "Full Stack Developer",
+    "description": "Work across the stack using Node.js and React.",
+    "company": {
+      "id": "comp-sf-startup",
+      "name": "SF Startup",
+      "website": "https://sfstartup.example.com",
+      "industry": "Internet"
+    },
+    "location": { "city": "San Francisco", "region": "CA", "country": "US", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 120000, "max": 170000, "currency": "USD", "period": "year" }
+  },
+  {
+    "id": "job-007",
+    "title": "データサイエンティスト",
+    "description": "機械学習モデルの構築と運用。",
+    "company": {
+      "id": "comp-tokyo-ml",
+      "name": "Tokyo ML Lab",
+      "website": "https://tokyoml.example.jp",
+      "industry": "AI"
+    },
+    "location": { "city": "東京", "region": "", "country": "JP", "remote": false },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 8000000, "max": 12000000, "currency": "JPY", "period": "year" }
+  },
+  {
+    "id": "job-008",
+    "title": "QA Engineer",
+    "description": "Automate tests and ensure product quality.",
+    "company": {
+      "id": "comp-berlin-qa",
+      "name": "Qualität Berlin",
+      "website": "https://qa-berlin.example.de",
+      "industry": "Software"
+    },
+    "location": { "city": "Berlin", "region": "BE", "country": "DE", "remote": true },
+    "employmentType": "part_time",
+    "salaryRange": { "min": 30000, "max": 45000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-009",
+    "title": "Product Manager",
+    "description": "Lead product development and strategy.",
+    "company": {
+      "id": "comp-nyc-product",
+      "name": "NYC Products Inc.",
+      "website": "https://nycproducts.example.com",
+      "industry": "Product"
+    },
+    "location": { "city": "New York", "region": "NY", "country": "US", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 110000, "max": 150000, "currency": "USD", "period": "year" }
+  },
+  {
+    "id": "job-010",
+    "title": "Data Engineer",
+    "description": "Build and maintain data pipelines.",
+    "company": {
+      "id": "comp-dublin-data",
+      "name": "Dublin Data",
+      "website": "https://dublindata.example.ie",
+      "industry": "Data"
+    },
+    "location": { "city": "Dublin", "region": "", "country": "IE", "remote": false },
+    "employmentType": "contract",
+    "salaryRange": { "min": 450, "max": 650, "currency": "EUR", "period": "day" }
+  },
+  {
+    "id": "job-011",
+    "title": "Frontend Engineer",
+    "description": "Craft responsive web UIs with React.",
+    "company": {
+      "id": "comp-amsterdam-web",
+      "name": "Amsterdam Web Co",
+      "website": "https://amsweb.example.nl",
+      "industry": "Web"
+    },
+    "location": { "city": "Amsterdam", "region": "NH", "country": "NL", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 50000, "max": 80000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-012",
+    "title": "Backend Engineer",
+    "description": "Design scalable backend services in Go.",
+    "company": {
+      "id": "comp-zurich-cloud",
+      "name": "Zurich Cloud",
+      "website": "https://zurichcloud.example.ch",
+      "industry": "Cloud"
+    },
+    "location": { "city": "Zürich", "region": "ZH", "country": "CH", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 110000, "max": 140000, "currency": "CHF", "period": "year" }
+  },
+  {
+    "id": "job-013",
+    "title": "DevOps Engineer",
+    "description": "Automate infrastructure with Terraform.",
+    "company": {
+      "id": "comp-sydney-devops",
+      "name": "Sydney DevOps",
+      "website": "https://sydneydevops.example.au",
+      "industry": "DevOps"
+    },
+    "location": { "city": "Sydney", "region": "NSW", "country": "AU", "remote": true },
+    "employmentType": "contract",
+    "salaryRange": { "min": 700, "max": 900, "currency": "AUD", "period": "day" }
+  },
+  {
+    "id": "job-014",
+    "title": "Support Engineer",
+    "description": "Help customers succeed with our API.",
+    "company": {
+      "id": "comp-remote-first",
+      "name": "Remote First",
+      "website": "https://remote.example.com",
+      "industry": "SaaS"
+    },
+    "location": { "city": "Remote", "region": "", "country": "US", "remote": true },
+    "employmentType": "part_time",
+    "salaryRange": { "min": 30000, "max": 45000, "currency": "USD", "period": "year" }
+  },
+  {
+    "id": "job-015",
+    "title": "UI/UX Designer",
+    "description": "Design intuitive interfaces and flows.",
+    "company": {
+      "id": "comp-oslo-design",
+      "name": "Oslo Design",
+      "website": "https://osnodesign.example.no",
+      "industry": "Design"
+    },
+    "location": { "city": "Oslo", "region": "", "country": "NO", "remote": false },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 600000, "max": 800000, "currency": "NOK", "period": "year" }
+  },
+  {
+    "id": "job-016",
+    "title": "Solutions Architect",
+    "description": "Drive cloud architecture for enterprise.",
+    "company": {
+      "id": "comp-singapore-cloud",
+      "name": "SG Cloud",
+      "website": "https://sgcloud.example.sg",
+      "industry": "Cloud"
+    },
+    "location": { "city": "Singapore", "region": "", "country": "SG", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 160000, "max": 220000, "currency": "SGD", "period": "year" }
+  },
+  {
+    "id": "job-017",
+    "title": "Site Reliability Engineer",
+    "description": "Keep systems reliable and performant.",
+    "company": {
+      "id": "comp-toronto-sre",
+      "name": "Toronto SRE",
+      "website": "https://torontosre.example.ca",
+      "industry": "Infrastructure"
+    },
+    "location": { "city": "Toronto", "region": "ON", "country": "CA", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 110000, "max": 140000, "currency": "CAD", "period": "year" }
+  },
+  {
+    "id": "job-018",
+    "title": "工程技术经理",
+    "description": "领导工程团队，推动交付。",
+    "company": {
+      "id": "comp-shanghai-tech",
+      "name": "上海科技",
+      "website": "https://shtech.example.cn",
+      "industry": "科技"
+    },
+    "location": { "city": "上海", "region": "", "country": "CN", "remote": false },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 400000, "max": 600000, "currency": "CNY", "period": "year" }
+  },
+  {
+    "id": "job-019",
+    "title": "Security Engineer",
+    "description": "Improve security posture and tooling.",
+    "company": {
+      "id": "comp-telaviv-sec",
+      "name": "Tel Aviv Security",
+      "website": "https://tlvsec.example.il",
+      "industry": "Security"
+    },
+    "location": { "city": "Tel Aviv", "region": "", "country": "IL", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 30000, "max": 45000, "currency": "ILS", "period": "month" }
+  },
+  {
+    "id": "job-020",
+    "title": "Game Developer",
+    "description": "Build engaging mobile games with Unity.",
+    "company": {
+      "id": "comp-helsinki-games",
+      "name": "Helsinki Games",
+      "website": "https://helsinkigames.example.fi",
+      "industry": "Gaming"
+    },
+    "location": { "city": "Helsinki", "region": "", "country": "FI", "remote": false },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 45000, "max": 70000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-021",
+    "title": "Go Developer",
+    "description": "Develop microservices in Go.",
+    "company": {
+      "id": "comp-krakow-go",
+      "name": "Kraków Go",
+      "website": "https://krakowgo.example.pl",
+      "industry": "Software"
+    },
+    "location": { "city": "Kraków", "region": "", "country": "PL", "remote": true },
+    "employmentType": "contract",
+    "salaryRange": { "min": 120, "max": 180, "currency": "PLN", "period": "hour" }
+  },
+  {
+    "id": "job-022",
+    "title": "Scala Developer",
+    "description": "Work on big data pipelines in Scala.",
+    "company": {
+      "id": "comp-milan-data",
+      "name": "Milano Data",
+      "website": "https://milandata.example.it",
+      "industry": "Data"
+    },
+    "location": { "city": "Milano", "region": "MI", "country": "IT", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 38000, "max": 65000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-023",
+    "title": "Rust Engineer",
+    "description": "Systems programming with Rust.",
+    "company": {
+      "id": "comp-prague-systems",
+      "name": "Prague Systems",
+      "website": "https://praguesys.example.cz",
+      "industry": "Systems"
+    },
+    "location": { "city": "Praha", "region": "", "country": "CZ", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 90000, "max": 130000, "currency": "CZK", "period": "month" }
+  },
+  {
+    "id": "job-024",
+    "title": "PHP Developer",
+    "description": "Maintain legacy systems and build new APIs.",
+    "company": {
+      "id": "comp-lisbon-web",
+      "name": "Lisbon Web",
+      "website": "https://lisweb.example.pt",
+      "industry": "Web"
+    },
+    "location": { "city": "Lisboa", "region": "", "country": "PT", "remote": false },
+    "employmentType": "part_time",
+    "salaryRange": { "min": 20000, "max": 35000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-025",
+    "title": "C# Developer",
+    "description": "Build enterprise apps on .NET.",
+    "company": {
+      "id": "comp-stockholm-net",
+      "name": "Stockholm .NET",
+      "website": "https://sthlmnet.example.se",
+      "industry": ".NET"
+    },
+    "location": { "city": "Stockholm", "region": "", "country": "SE", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 40000, "max": 70000, "currency": "SEK", "period": "month" }
+  },
+  {
+    "id": "job-026",
+    "title": "Business Analyst",
+    "description": "Analyze business requirements and processes.",
+    "company": {
+      "id": "comp-copenhagen-biz",
+      "name": "Copenhagen Biz",
+      "website": "https://cphbiz.example.dk",
+      "industry": "Consulting"
+    },
+    "location": { "city": "København", "region": "", "country": "DK", "remote": false },
+    "employmentType": "temporary",
+    "salaryRange": { "min": 300, "max": 400, "currency": "EUR", "period": "day" }
+  },
+  {
+    "id": "job-027",
+    "title": "Intern iOS",
+    "description": "Join the team and learn iOS development.",
+    "company": {
+      "id": "comp-rome-mobile",
+      "name": "Roma Mobile",
+      "website": "https://romamobile.example.it",
+      "industry": "Mobile"
+    },
+    "location": { "city": "Roma", "region": "RM", "country": "IT", "remote": false },
+    "employmentType": "internship",
+    "salaryRange": { "min": 600, "max": 900, "currency": "EUR", "period": "month" }
+  },
+  {
+    "id": "job-028",
+    "title": "Freelance Designer",
+    "description": "Work on branding projects.",
+    "company": {
+      "id": "comp-porto-design",
+      "name": "Porto Design",
+      "website": "https://portodesign.example.pt",
+      "industry": "Design"
+    },
+    "location": { "city": "Porto", "region": "", "country": "PT", "remote": true },
+    "employmentType": "freelance",
+    "salaryRange": { "min": 30, "max": 60, "currency": "EUR", "period": "hour" }
+  },
+  {
+    "id": "job-029",
+    "title": "Marketing Manager",
+    "description": "Lead marketing campaigns across channels.",
+    "company": {
+      "id": "comp-vienna-marketing",
+      "name": "Vienna Marketing",
+      "website": "https://viennamktg.example.at",
+      "industry": "Marketing"
+    },
+    "location": { "city": "Wien", "region": "", "country": "AT", "remote": true },
+    "employmentType": "full_time",
+    "salaryRange": { "min": 45000, "max": 65000, "currency": "EUR", "period": "year" }
+  },
+  {
+    "id": "job-030",
+    "title": "Technical Writer",
+    "description": "Create clear and concise documentation.",
+    "company": {
+      "id": "comp-prague-docs",
+      "name": "Prague Docs",
+      "website": "https://praguedocs.example.cz",
+      "industry": "Documentation"
+    },
+    "location": { "city": "Praha", "region": "", "country": "CZ", "remote": true },
+    "employmentType": "part_time",
+    "salaryRange": { "min": 20, "max": 35, "currency": "EUR", "period": "hour" }
+  }
+]

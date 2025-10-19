@@ -1,0 +1,40 @@
+# Xcode
+.DS_Store
+*/build/
+build/
+DerivedData/
+*.xcuserdatad/
+*.xcuserdata/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcworkspace/xcuserdata
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Archive
+*.xcarchive
+
+# User settings
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Other
+*.orig
+*.orig.*

@@ -1,0 +1,1 @@
+Sample assets folder. Add images referenced by markdown here.

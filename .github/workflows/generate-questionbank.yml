@@ -1,0 +1,54 @@
+name: Generate QuestionBank Module
+
+on:
+  pull_request:
+  push:
+    branches: [ main, master, develop, feat/** ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python deps (optional Excel support)
+        run: |
+          python -m pip install --upgrade pip
+          pip install openpyxl
+
+      - name: Run generator on examples
+        run: |
+          python tools/questionbank_generator.py \
+            --input examples/input/questions_zh-Hant.csv \
+            --assets examples/assets \
+            --output examples/output \
+            --package-name QuestionBank \
+            --locale zh-Hant \
+            --chunk-min 2 --chunk-max 3 \
+            --lazy --copy-assets
+
+      - name: Verify output exists
+        run: |
+          test -f examples/output/QuestionBank_zh-Hant/Package.swift
+          test -f examples/output/reports/report.html
+
+      - name: Ensure no errors in report (smoke test)
+        run: |
+          python - <<'PY'
+          import json,sys
+          data=json.load(open('examples/output/reports/summary.json'))
+          errs=data.get('errors') or []
+          assert not errs, f"Errors found: {errs}"
+          PY
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: questionbank-report
+          path: examples/output/reports/

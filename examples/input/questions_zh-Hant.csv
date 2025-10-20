@@ -1,0 +1,4 @@
+id,locale,chapter,difficulty,year,stem,option_1,option_2,option_3,option_4,correct_index,explanation
+q1,zh-Hant,代數,簡單,2021,已知 2x + 3 = 7，則 x = ？,1,2,3,4,2,此題為一次方程，移項後 2x = 4，故 x = 2。
+q2,zh-Hant,幾何,中等,2020,一個三角形內角和為？,90°,120°,180°,270°,3,三角形內角和恆為 180°。
+q3,zh-Hant,代數,困難,2019,若 f(x) = x^2，則 f(3) = ？,3,6,9,12,3,代入 x=3，得 3^2 = 9。

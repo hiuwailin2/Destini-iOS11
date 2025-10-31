@@ -12,6 +12,13 @@
 		EBB1C7461B9633A60011F5C3 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EBB1C7441B9633A60011F5C3 /* Main.storyboard */; };
 		EBB1C7481B9633A60011F5C3 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EBB1C7471B9633A60011F5C3 /* Images.xcassets */; };
 		EBB1C74B1B9633A60011F5C3 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = EBB1C7491B9633A60011F5C3 /* LaunchScreen.xib */; };
+		1BECBD8B60A540BEB980C7C9 /* DSEHistoryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4C9CE349E645CA9F0D1148 /* DSEHistoryApp.swift */; };
+		8C4CBFAF943B4FCA99CF0D49 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1126DA1FF89143089E9CA422 /* Models.swift */; };
+		394A12EC5F0B4D018F3A588F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DCA329D00F040FFBF6F15E6 /* ContentView.swift */; };
+		49EE8BF7093149A992DB9299 /* PaperSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA66F88EC894D0993A5C5B0 /* PaperSelectionView.swift */; };
+		A438DC1FE5334D199800D755 /* QuestionTypeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334EEEC4DC2749FEA0C2843E /* QuestionTypeListView.swift */; };
+		A8E7A11689384D9F9441E1C6 /* QuestionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36185AB7FE4F4E9B9EB16571 /* QuestionListView.swift */; };
+		371DF6C65DC4462BA1D02536 /* QuestionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38223674849A4EF09486DD1B /* QuestionDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -22,6 +29,13 @@
 		EBB1C7451B9633A60011F5C3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		EBB1C7471B9633A60011F5C3 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		EBB1C74A1B9633A60011F5C3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
+		AC4C9CE349E645CA9F0D1148 /* DSEHistoryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSEHistoryApp.swift; sourceTree = "<group>"; };
+		1126DA1FF89143089E9CA422 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		6DCA329D00F040FFBF6F15E6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BCA66F88EC894D0993A5C5B0 /* PaperSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperSelectionView.swift; sourceTree = "<group>"; };
+		334EEEC4DC2749FEA0C2843E /* QuestionTypeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionTypeListView.swift; sourceTree = "<group>"; };
+		36185AB7FE4F4E9B9EB16571 /* QuestionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionListView.swift; sourceTree = "<group>"; };
+		38223674849A4EF09486DD1B /* QuestionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,7 +74,14 @@
 				EBB1C7471B9633A60011F5C3 /* Images.xcassets */,
 				EBB1C7491B9633A60011F5C3 /* LaunchScreen.xib */,
 				EBB1C73E1B9633A60011F5C3 /* Supporting Files */,
-			);
+			
+				AC4C9CE349E645CA9F0D1148 /* DSEHistoryApp.swift */,
+				1126DA1FF89143089E9CA422 /* Models.swift */,
+				6DCA329D00F040FFBF6F15E6 /* ContentView.swift */,
+				BCA66F88EC894D0993A5C5B0 /* PaperSelectionView.swift */,
+				334EEEC4DC2749FEA0C2843E /* QuestionTypeListView.swift */,
+				36185AB7FE4F4E9B9EB16571 /* QuestionListView.swift */,
+				38223674849A4EF09486DD1B /* QuestionDetailView.swift */,);
 			path = Destini;
 			sourceTree = "<group>";
 		};
@@ -146,7 +167,14 @@
 			files = (
 				EBB1C7431B9633A60011F5C3 /* ViewController.swift in Sources */,
 				EBB1C7411B9633A60011F5C3 /* AppDelegate.swift in Sources */,
-			);
+			
+				1BECBD8B60A540BEB980C7C9 /* DSEHistoryApp.swift in Sources */,
+				8C4CBFAF943B4FCA99CF0D49 /* Models.swift in Sources */,
+				394A12EC5F0B4D018F3A588F /* ContentView.swift in Sources */,
+				49EE8BF7093149A992DB9299 /* PaperSelectionView.swift in Sources */,
+				A438DC1FE5334D199800D755 /* QuestionTypeListView.swift in Sources */,
+				A8E7A11689384D9F9441E1C6 /* QuestionListView.swift in Sources */,
+				371DF6C65DC4462BA1D02536 /* QuestionDetailView.swift in Sources */,);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
@@ -216,7 +244,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -262,7 +290,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -275,12 +303,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Destini/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.YourName.Destini;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Off;
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -289,12 +317,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Destini/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.YourName.Destini;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Off;
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
